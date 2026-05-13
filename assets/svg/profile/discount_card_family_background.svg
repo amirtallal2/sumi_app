@@ -1,0 +1,11 @@
+<svg width="382" height="209" viewBox="0 0 382 209" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="382" height="209" rx="16" fill="#1AB385"/>
+<mask id="mask0_discount_card_family" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="382" height="209">
+<rect width="382" height="209" rx="16" fill="#1D2035"/>
+</mask>
+<g mask="url(#mask0_discount_card_family)">
+<path d="M-147.657 105.39C-147.657 105.39 -30.0604 213.975 -5.44842 119.03C19.1636 24.0852 167.336 97.3832 167.336 97.3832C167.336 97.3832 280.347 148.632 233.127 -74.6402" stroke="white" stroke-opacity="0.19" stroke-width="2"/>
+<path d="M-7.52526 199.644C-7.52526 199.644 40.6251 52.8913 109.976 128.909C179.327 204.927 271.993 77.6333 271.993 77.6333C271.993 77.6333 341.293 -2.39476 439.125 214.459" stroke="white" stroke-opacity="0.08" stroke-width="2"/>
+<path d="M-5.22448 240.939C-5.22448 240.939 42.9258 94.1862 112.277 170.204C181.628 246.222 274.294 118.928 274.294 118.928C274.294 118.928 343.593 38.9002 441.425 255.754" stroke="white" stroke-opacity="0.02" stroke-width="2"/>
+</g>
+</svg>
